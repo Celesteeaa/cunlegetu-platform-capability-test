@@ -1,0 +1,11 @@
+platform,content_types,subtitle_formats,max_resolution_tested,result,test_date,notes
+YouTube,"video, subtitles","SRT, TXT, ASS, VTT","720p (free); 4K 2160p (members)","success",2026-12-23,"4K is members-only server-side extraction"
+X (Twitter),"video, images",,1080p,success,2026-12-23,
+Instagram,"video, images, albums",,1080p,success,2026-12-23,
+TikTok,video,,1080p,success,2026-12-23,
+Bilibili,video,,1080p,success,2026-12-23,
+Xiaohongshu,"video, images",,1080p,success,2026-12-23,
+Weibo,,,,"not supported",2026-12-23,
+Facebook,"video (incl. Reels)",,,not tested,,
+Pinterest,"images, video",,,not tested,,
+Vimeo,video,,,not tested,,
